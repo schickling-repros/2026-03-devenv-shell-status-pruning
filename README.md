@@ -42,4 +42,4 @@ On my machine, the shell-entry task phase includes the `slow:dep` sleep even tho
 
 ## Related Issue
 
-TBD
+https://github.com/cachix/devenv/issues/2681
